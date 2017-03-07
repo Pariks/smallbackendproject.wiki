@@ -1,15 +1,15 @@
 ### What would you change in your architecture to cope with the load?
 1. Divide load 100000/13 = equally. Why 13? Because we have 26 alphabets and page name starting with 2 alphabets/cron
-* I will create 13 cron running simultaneously. 
-* Each cron handles fan pages name starting with two alphabets in a sequence.
-* For example 1st cron will handle all pages starting with A & B, 2nd will handle C & D and rest will follow likewise till 13th cron with Y & Z
+* * I will create 13 cron running simultaneously. 
+* * Each cron handles fan pages name starting with two alphabets in a sequence.
+* * For example 1st cron will handle all pages starting with A & B, 2nd will handle C & D and rest will follow likewise till 13th cron with Y & Z
  
 2. Use MongoDb
-* Right now I have used MySql considering a small application and limited fan pages.
-* If we have to deal with more than 100,000 fan pages and cron inserting into db every 10 minutes, it becomes problem of big data
-* And MongoDb is very good choice for storing such huge amount of data and do big data analysis.
-* Idea again is the same as above. Create 13 documents. Each handles fan pages name starting with two alphabets in a sequence.
-* For example 1st document will handle all pages starting with A & B, 2nd will handle C & D and rest will follow likewise till 13th document with Y & Z  
+* * Right now I have used MySql considering a small application and limited fan pages.
+* * If we have to deal with more than 100,000 fan pages and cron inserting into db every 10 minutes, it becomes problem of big data
+* * And MongoDb is very good choice for storing such huge amount of data and do big data analysis.
+* * Idea again is the same as above. Create 13 documents. Each handles fan pages name starting with two alphabets in a sequence.
+* * For example 1st document will handle all pages starting with A & B, 2nd will handle C & D and rest will follow likewise till 13th document with Y & Z  
 
 ### What kind of other possible problems would you think of?
 I will try to answer in the context of above answer.
