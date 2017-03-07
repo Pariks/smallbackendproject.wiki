@@ -8,6 +8,7 @@
 3. **-getFans.php** //is api file which returns different format json output like, Linechart, table and multiplepage
 4. **-config/config.php** //is configuration file where database configuration and fb app is and secret can be set
 5. **-databaseExports/** //has two .sql file to be imported into db
+   * Note*- Database used here is MySql with Apache server
 
 
 ### Here is a simple guide to setup project locally.
