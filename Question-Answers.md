@@ -1,6 +1,6 @@
 ### What would you change in your architecture to cope with the load?
 1. Divide load 100000/13 = equally. Why 13? Because we have 26 alphabets and page name starting with 2 alphabets/cron
-+=> I will create 13 cron running simultaneously. 
+* => I will create 13 cron running simultaneously. 
 +=> Each cron handles fan pages name starting with two alphabets in a sequence.
 +=> For example 1st cron will handle all pages starting with A & B, 2nd will handle C & D and rest will follow likewise till 13th cron with Y & Z
  
