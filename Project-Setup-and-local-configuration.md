@@ -23,7 +23,8 @@
 5. Setup crontab to run every 1 hour 
     *  **0 * * * * /{path to /}cronHourlyFanCount.php --uri=CocaCola --page_id=40796308305**
 
-or you can run from a command prompt by being in project root type=> **php cronHourlyFanCount.php --uri=CocaCola --page_id=40796308305**
+or you can run from a command prompt by being in project root type
+    *  **php cronHourlyFanCount.php --uri=CocaCola --page_id=40796308305**
 
      * It will insert into a table with a lastest fan count for fan page CocaCola.
 6. From browser make request to **{localhost}getFans.php?page_id=40796308305&format=linechart** to see result in json format
