@@ -24,7 +24,7 @@ I will try to answer in the context of above answer.
 
 3. we are inserting too much of data every 10 minutes. So MongoDb document has a limit of 25MB of data/document. So we need to handle failure insertion. 
 
-### How would you propose to control data quality?
+# How would you propose to control data quality?
 Well, we are depending on respective API call. 
 * So to manage a quality of data we need to test application and crons manually as well as automated testing. We need to include all possible scenarios of failure in automated or unit testing script. 
 * Back and forth data verification.  
