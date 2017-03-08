@@ -12,6 +12,8 @@
 
 
 ### Here is a simple guide to setup project locally.
+***
+
 
 1. Clone repository
 2. Import Tables into database from project root
